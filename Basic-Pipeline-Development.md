@@ -90,13 +90,31 @@ The following code first creates a new JSON property called `response` and then 
 The most important attribute of the route node is `dependencies`. This is set to the value `[
 listener"]`. This value indicates to the ASB that this node will process any messages flowing out of the listener node. Thus, incoming REST messages are then routed to the `route0` node above, and it transforms them to the output format we need.
 
-_**Dependency Format**_
-The dependencies is how all the routing occurs for messages streaming inside the ASB. The dependency is a vector in the format
+_**Output**_
+~~~~
+"output": {
+	"type":"rest_responder",
+	"dependencies":["listener", "route0"]
+}
+~~~~
 
-`[["dependencyA","AndDependencyB"],["OrDependencyC","!NotDependencyD"],["dependencyA.error"]]`
+Output nodes are used to send output back to the external systems. In this case the output node sends a response back to the incoming REST message. 
 
-The dependency vector shown above indicates that a node will accept a message which is flowing out of a route node named `dependencyA` and also must have been processed by the node `AndDependencyB` successfully.
+The meta-data in the message informs the rest_responder node which system to send the message back to. This is the same client which sent us the incoming REST message, as REST follows a request/response model. 
 
-Alternatively, it will also accept a message flowing out successfully from node `OrDependencyC` as long as the same message was not processed at all by node named `NotDependencyD`.
+This node processes messages which have traversed successfully from the listener and route0 nodes, i.e. messages which have been correctly transformed and then sends the response back to the calling REST client. This completes the Hello World pipeline. 
 
-Finally it will also accept messages which failed process (i.e. had an error) for route named `dependencyA`.
+_**Deploying the flow**_
+To deploy the flow simply paste the code above in a file called pipeline_RESTHello.json or <any other name>.json and place this file inside the <ASB_Install_Path>/flows directory and restart the ESB. 
+
+_**Testing the flow**_
+The REST endpoint for the flow will be
+
+`http://127.0.0.1:9090/hello`
+
+The following CURL command shows the input and corresponding output
+~~~~
+$ curl -d {\"name\":\"ASB\"} -H "Content-Type: application/json" -X POST http://127.0.0.1:9090/hello
+
+{"response":"Hello ASB"}
+~~~~
