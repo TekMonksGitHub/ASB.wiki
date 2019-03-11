@@ -71,3 +71,32 @@ The `isMessageGenerator` attribute is a special attribute which declares that pa
 
 All ASB listeners are message generators and must have this attribute present and marked `true`. Otherwise the pipeline will never process any incoming message. 
 
+_**Route0**_
+~~~~
+"route0":{
+	"type": "js",
+	"dependencies":["listener"],
+	"isAsync": false,
+	"js":"message.content.response = `Hello ${message.content.name}`; delete message.content.name;"
+}
+~~~~
+
+All route nodes in the pipeline are named as "routeN" where N is any unique number. Route nodes is where the actual processing or transformation occurs. The `message.content` variable of the incoming message contains the message content. The route node will typically transform this content and/or route it to a database or external system.
+
+In this example, the route node is a simple JS node. That is, it is a Javascript node. JS nodes can specify inline Javascript by using the `js` attribute, or point to an external Javascript code file which contains the transformation logic by using the `module` attribute pointing to the path of the external Javascript file. In this case we are using an inline javascript.
+
+The following code first creates a new JSON property called `response` and then sets its value to Hello plus the incoming name. It then deletes the incoming JSON property called `name`, thus, transforming the message to the required output format.
+
+The most important attribute of the route node is `dependencies`. This is set to the value `[
+listener"]`. This value indicates to the ASB that this node will process any messages flowing out of the listener node. Thus, incoming REST messages are then routed to the `route0` node above, and it transforms them to the output format we need.
+
+_**Dependency Format**_
+The dependencies is how all the routing occurs for messages streaming inside the ASB. The dependency is a vector in the format
+
+`[["dependencyA","AndDependencyB"],["OrDependencyC","!NotDependencyD"],["dependencyA.error"]]`
+
+The dependency vector shown above indicates that a node will accept a message which is flowing out of a route node named `dependencyA` and also must have been processed by the node `AndDependencyB` successfully.
+
+Alternatively, it will also accept a message flowing out successfully from node `OrDependencyC` as long as the same message was not processed at all by node named `NotDependencyD`.
+
+Finally it will also accept messages which failed process (i.e. had an error) for route named `dependencyA`.
