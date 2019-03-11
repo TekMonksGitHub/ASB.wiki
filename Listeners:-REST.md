@@ -1,4 +1,5 @@
-The REST Listener 
+**The REST Listener**
+
 The REST listener node is used to implement API oriented flows. It starts a REST server listening for incoming REST messages on the specified IP, Port, URL etc.
 
 The code block below documents the format for the REST Listener node.
