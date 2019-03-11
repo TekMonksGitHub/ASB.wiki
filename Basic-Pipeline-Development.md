@@ -105,9 +105,11 @@ The meta-data in the message informs the rest_responder node which system to sen
 This node processes messages which have traversed successfully from the listener and route0 nodes, i.e. messages which have been correctly transformed and then sends the response back to the calling REST client. This completes the Hello World pipeline. 
 
 _**Deploying the flow**_
+
 To deploy the flow simply paste the code above in a file called pipeline_RESTHello.json or <any other name>.json and place this file inside the <ASB_Install_Path>/flows directory and restart the ESB. 
 
 _**Testing the flow**_
+
 The REST endpoint for the flow will be
 
 `http://127.0.0.1:9090/hello`
