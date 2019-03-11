@@ -27,4 +27,4 @@ When specifying your cron values you'll need to make sure that your values fall 
 
 The property `isMessageGenerator` must be set to true for this node.
 
-The CRON listener injects an empty CRON message to start the flow, when it is activated.
+The CRON listener injects an empty message to start the flow, when it is activated.
