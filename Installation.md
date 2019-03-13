@@ -24,3 +24,9 @@ For HTTP flows a load balancer must be added in front to balance the ESB nodes. 
 The diagram below illustrates the two HA patterns for the ASB.
 
 ![ASB HA Patterns](https://raw.githubusercontent.com/TekMonksGitHub/raw/master/ASB%20HA%20Patterns.png)
+
+***
+ 
+# System Requirements
+
+Minimum recommended system requirements based on medium load - 8 GB RAM, 2 Cores, 5 GB disk space assuming no message persistence and weekly log rotation.
