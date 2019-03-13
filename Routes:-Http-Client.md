@@ -42,7 +42,7 @@ The following is an example of calling a SOAP service, within a REST wrappers, a
 {
 	"flow": {
 		"name":"Expose SOAP API as REST",
-		"disabled": true,
+		"disabled": false,
 		"autoGC": false
 	},
 	"listener": {
