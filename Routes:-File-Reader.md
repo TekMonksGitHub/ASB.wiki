@@ -10,13 +10,13 @@ The code block below documents the format for the File Reader route node.
 "route0":{
 	"type": "filereader",
 	"dependencies":["listener"],
-	"filepath":"c:/test/in/myfile.txt",
+	"path":"c:/test/in/myfile.txt",
         "donePath":"c:/test/done",
         "encoding":"utf8"
 }
 ~~~~
 
-The `filepath` property is used to point to the file to read. 
+The `path` property is used to point to the file to read. 
 
 The file reader can be used in conjunction with the file listener node, in which case `filepath` property is not needed as the the file listener passes the file path to the file reader.
 
