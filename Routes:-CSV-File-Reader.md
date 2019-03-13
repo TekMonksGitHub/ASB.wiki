@@ -1,10 +1,10 @@
 **The CSV File Reader Route**
 
-The CSVFileReader route node is used to read CSV files and convert them into JSON messages. Each row of the CSV is transformed into one JSON message object.
+The CSV File Reader route node is used to read CSV files and convert them into JSON messages. Each row of the CSV is transformed into one JSON message object.
 
 This node does not parse the CSV line itself. That is done by the CSV Parser routing node. 
 
-The code block below documents the format for the CSVFileReader route node.
+The code block below documents the format for the CSV File Reader route node.
 
 ~~~~
 "route0":{
