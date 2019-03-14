@@ -4,7 +4,7 @@ The File Writer route node is used to write data to files. The file write node w
 
 This node does not parse the parse the data itself and no assumptions are made about the file data format. The property `message.content` contains the data to write out.
 
-The code block below documents the format for the File Reader route node.
+The code block below documents the format for the File Writer route node.
 
 ~~~~
 "route0": {
