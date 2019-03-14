@@ -22,7 +22,7 @@ The code block below documents the format for the HTTP client route node.
 }
 ~~~~
 
-The `host` property is used to point to the HTTP hsot.
+The `host` property is used to point to the HTTP host.
 
 The `port` is used to indicate the transport port.
 
