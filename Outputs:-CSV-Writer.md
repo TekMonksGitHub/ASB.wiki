@@ -1,6 +1,6 @@
 **The CSV File Writer Output**
 
-The CSV File Writer route node is used to write data to files in CSV format. The csv file write node writes the entire message to the file at once. However, it is capable of appending, thus, writing multiple messages to the same file in append mode, if configured to do so.
+The CSV File Writer output node is used to write data to files in CSV format. The csv file write node writes the entire message to the file at once. However, it is capable of appending, thus, writing multiple messages to the same file in append mode, if configured to do so.
 
 This node will parse the parse the JSON data itself, and convert it to CSV. The property `message.content` contains the JSON data to write out as CSV.
 
