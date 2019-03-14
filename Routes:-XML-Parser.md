@@ -32,8 +32,8 @@ The code block below illustrates a pipeline to transform an XML file to a JSON f
 	"route0":{
 		"type": "filereader",
 		"dependencies":["listener"],
-        "donePath":"c:/test/done",
-        "encoding":"utf8"
+		"donePath":"c:/test/done",
+		"encoding":"utf8"
 	},
 	"route1": {
 		"type":"xmlparser",
@@ -41,7 +41,7 @@ The code block below illustrates a pipeline to transform an XML file to a JSON f
 	},
 	"output": {
 		"type": "filewriter",
-        "dependencies":"route1",
+		"dependencies":"route1",
 		"path":"c:/test/Test.json",
 		"prettyJSON": 4,
 		"append": false,
