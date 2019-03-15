@@ -81,7 +81,7 @@ _**Route0**_
 }
 ~~~~
 
-All route nodes in the pipeline are named as "routeN" where N is any unique number. Route nodes is where the actual processing or transformation occurs. The `message.content` variable of the incoming message contains the message content. The route node will typically transform this content and/or route it to a database or external system.
+All route nodes in the pipeline are named as "routeN" where N is any unique number. Route nodes are where the actual processing or transformations occur. The `message.content` variable of the incoming message contains the message content. The route node will typically transform this content and/or route it to a database or external system.
 
 In this example, the route node is a simple JS node. That is, it is a Javascript node. JS nodes can specify inline Javascript by using the `js` attribute, or point to an external Javascript code file which contains the transformation logic by using the `module` attribute pointing to the path of the external Javascript file. In this case we are using an inline javascript.
 
@@ -106,7 +106,7 @@ This node processes messages which have traversed successfully from the listener
 
 _**Deploying the flow**_
 
-To deploy the flow simply paste the code above in a file called pipeline_RESTHello.json or <any other name>.json and place this file inside the <ASB_Install_Path>/flows directory and restart the ESB. 
+To deploy the flow simply paste the code above in a file called `pipeline_RESTHello.json` or `<any other name>.json` and place this file inside the `<ASB_Install_Path>/flows` directory and restart the ESB. 
 
 _**Testing the flow**_
 
