@@ -1,6 +1,6 @@
 **The Mustache Parser Route**
 
-The Mustache Parser route node is used to parse an mustache template using JSON object from message. ASB uses the [Mustache](https://github.com/janl/mustache.js/) for this.
+The Mustache Parser route node is used to parse an mustache template using JSON object from message. ASB uses the [Mustache](https://github.com/janl/mustache.js/) library for this.
 
 The Mustache parser will parse the incoming mustache template, and then produce a corresponding output document using the message content. To find out how to develop a proper Mustache template, please refer to the documentation for Mustache [here](https://github.com/janl/mustache.js/)
 
