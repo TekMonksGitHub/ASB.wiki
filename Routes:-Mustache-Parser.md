@@ -18,7 +18,7 @@ The template property points to the mustache document template to be used to ren
 
 The `message.content` of the incoming message must be a Javascript object and this is used to render the template.
 
-The code block below illustrates a pipeline to transform a JSON file to a XML file using the Mustache Parser.
+The code block below illustrates a pipeline to transform a JSON file to an XML file using the Mustache Parser.
 
 ~~~~
 {
