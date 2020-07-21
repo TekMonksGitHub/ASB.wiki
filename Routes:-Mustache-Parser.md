@@ -45,7 +45,7 @@ The code block below illustrates a pipeline to transform a JSON file to a XML fi
 	},
 	"output": {
 		"type": "filewriter",
-        "dependencies": "route1",
+        	"dependencies": "route1",
 		"path": "c:/test/json2xml_out.xml",
 		"append": false,
 		"writeCloseTimeout": 5000,
