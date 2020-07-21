@@ -25,3 +25,5 @@ exports.start = (routeName, listener, messageContainer, _message) => {
     ....
 }
 ~~~~
+
+The listener must return the message content - regardless of whether inline `js` or `module` properties are used to implement the logic.
