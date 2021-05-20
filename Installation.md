@@ -4,9 +4,12 @@
 
 **Step 2** Download the latest release from https://github.com/TekMonksGitHub/json_esb/releases
 
-**Step 3** Optionally install the following node modules, line-by-line, papaparse, fast-xml-parser, cron using the command 
+**Step 3** Optionally install the node modules using the command 
 
-`npm install <name of the module>`
+```
+Windows: install.sh.bat
+*nix: sh ./install.sh.bat
+```
 
 **Step 4** Start the ESB using either esb.sh or esb.bat depending on the OS.
 
