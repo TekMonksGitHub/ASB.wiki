@@ -26,7 +26,7 @@ For HTTP flows a load balancer must be added in front to balance the ESB nodes. 
 
 The diagram below illustrates the two HA patterns for the ASB.
 
-![ASB HA Patterns](https://raw.githubusercontent.com/TekMonksGitHub/raw/master/ASB%20HA%20Patterns.png)
+![ASB HA Patterns](https://raw.githubusercontent.com/TekMonksGitHub/raw/master/asb/ASB%20HA%20Patterns.png)
 
 ***
  
