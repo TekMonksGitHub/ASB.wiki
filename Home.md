@@ -1,6 +1,6 @@
 Welcome to the ASB wiki!
 
-ASB (API ESB) is an asynchronous, parallel and very high performance, enterprise ESB.
+ASB (AI ESB) is an asynchronous, parallel and very high performance, enterprise ESB.
 
 Fully asynchronous, and very easy to use.
 
