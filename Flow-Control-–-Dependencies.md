@@ -10,4 +10,4 @@ Alternatively, it will also accept a message flowing out successfully from node 
 
 Finally, it will also accept messages which failed processing (i.e. had an error) for the route named `dependencyA`.
 
-ASB is asynchronous, and message-driven - not synchronous flow-driven, so messages get routed to nodes that can process them, as soon as the message satisfies the dependency victory for that particular ASB node. Dependency vectors allow us to build complicated micro-streams based flows, and in the simpler case, simple waterfall model-based flows. 
+ASB is asynchronous, and message-driven - not synchronous flow-driven, so messages get routed to nodes that can process them, as soon as the message satisfies the dependency vector for that particular ASB node. Dependency vectors allow us to build complicated micro-streams or graph based flows, and in the simpler case, simple waterfall model-based flows. 
